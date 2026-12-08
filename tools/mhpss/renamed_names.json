@@ -1,0 +1,233 @@
+[
+ [
+  "180",
+  "221d041d-1c52-49aa-a370-d0c763893b8f",
+  "en",
+  "Epilepsy",
+  "Epilepsy (MSF)",
+  [
+   "155AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "19ff0ea5-18cf-4840-9add-bc0979f02023"
+  ]
+ ],
+ [
+  "3155",
+  "f899935f-13f0-472e-b1dd-569ead3c63f1",
+  "ar",
+  "الشعور بالتعب أو بقلة الحيوية.",
+  "الشعور بالتعب أو بقلة الحيوية. (MSF)",
+  [
+   "167069AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "522",
+  "f3753bd0-13cf-4bc0-887b-bf9c0e50cc97",
+  "en",
+  "Abortion",
+  "Abortion (MSF)",
+  [
+   "075a227e-f9ed-4b88-ac13-0d253ba15567"
+  ]
+ ],
+ [
+  "3383",
+  "2be92591-da1b-4418-ba49-43b3fc0e4ce5",
+  "en",
+  "Mother pregnant or currently breastfeeding",
+  "Mother pregnant or currently breastfeeding (MSF)",
+  [
+   "e256d05e-6a15-4f33-874a-ee9761d497d4"
+  ]
+ ],
+ [
+  "1004",
+  "02e8a7bc-d18c-4650-bf47-c8e52f493f3b",
+  "fr",
+  "Soins de santé sexuelle et reproductive",
+  "Soins de santé sexuelle et reproductive (MSF)",
+  [
+   "cda613c9-dd03-405a-af7c-c44212b08586"
+  ]
+ ],
+ [
+  "1385",
+  "26dbcb48-52f2-42f3-a0d5-948fba107708",
+  "fr",
+  "Service de consultation externe",
+  "Service de consultation externe (MSF)",
+  [
+   "160542AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "1385",
+  "26dbcb48-52f2-42f3-a0d5-948fba107708",
+  "en",
+  "Outpatient department",
+  "Outpatient department (MSF)",
+  [
+   "160542AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "160",
+  "2066f043-2f21-4c19-8c04-77301d7404f9",
+  "fr",
+  "Dépression",
+  "Dépression (MSF)",
+  [
+   "119537AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "160",
+  "2066f043-2f21-4c19-8c04-77301d7404f9",
+  "en",
+  "Depression",
+  "Depression (MSF)",
+  [
+   "119537AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "3407",
+  "db316f14-259b-40ab-89c5-7d3187967f82",
+  "en",
+  "Comments",
+  "Comments (MSF)",
+  [
+   "56b1270b-df70-454e-860c-488b4f8f7ed6"
+  ]
+ ],
+ [
+  "3166",
+  "eeac083f-9acd-4c04-bafc-b4266a02a3a3",
+  "ar",
+  "قلة الاهتمام أو الاستمتاع بممارسة الأشياء",
+  "قلة الاهتمام أو الاستمتاع بممارسة الأشياء (MSF)",
+  [
+   "167006AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "3157",
+  "eb14c9f6-8c32-4cbb-a595-66ffd72b8cdb",
+  "ar",
+  "الشعور بعدم الرضا عن النفس أو بالفشل أو الإحباط تجاه ذويك.",
+  "الشعور بعدم الرضا عن النفس أو بالفشل أو الإحباط تجاه ذويك. (MSF)",
+  [
+   "167071AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "3312",
+  "35910034-cc37-4dd1-abb7-ce140b0eff2b",
+  "en",
+  "Unwanted pregnancy",
+  "Unwanted pregnancy (MSF)",
+  [
+   "123572AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "138",
+  "0d9a7323-b54a-4d2b-a231-e34fa54e3a54",
+  "en",
+  "Chronic obstructive pulmonary disease",
+  "Chronic obstructive pulmonary disease (MSF)",
+  [
+   "1295AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "1634",
+  "473f0ea3-92e5-4a99-bbe0-358e371355ee",
+  "fr",
+  "Trouble panique",
+  "Trouble panique (MSF)",
+  [
+   "130967AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "3167",
+  "0902dd6a-3f4e-422c-92eb-10e89cb783e2",
+  "ar",
+  "الشعور بالحزن أو ضيق الصدر أو اليأس",
+  "الشعور بالحزن أو ضيق الصدر أو اليأس (MSF)",
+  [
+   "167007AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "3160",
+  "5723ae77-b752-404a-a5dd-5b1d8be222c4",
+  "ar",
+  "الشعور بتفضيل الموت عن الحياة أو بإيذاء النفس بطريقة ما.",
+  "الشعور بتفضيل الموت عن الحياة أو بإيذاء النفس بطريقة ما. (MSF)",
+  [
+   "167074AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "1000",
+  "f7ade35b-035d-4bda-a161-6b5fb6e7cfd9",
+  "en",
+  "Mobile clinic",
+  "Mobile clinic (MSF)",
+  [
+   "08cd4b4a-4b0b-4391-987b-b5b3d770d30f"
+  ]
+ ],
+ [
+  "436",
+  "7aac5027-56ff-43a2-aa01-139841f10db4",
+  "en",
+  "Recurrent major depressive episodes, mild",
+  "Recurrent major depressive episodes, mild (MSF)",
+  [
+   "127799AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "436",
+  "7aac5027-56ff-43a2-aa01-139841f10db4",
+  "fr",
+  "Trouble dépressif récurrent, épisode actuel léger",
+  "Trouble dépressif récurrent, épisode actuel léger (MSF)",
+  [
+   "127799AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "107",
+  "c10a05bc-e814-4693-a789-1eb884270381",
+  "fr",
+  "Asthme",
+  "Asthme (MSF)",
+  [
+   "121375AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "107",
+  "c10a05bc-e814-4693-a789-1eb884270381",
+  "en",
+  "Asthma",
+  "Asthma (MSF)",
+  [
+   "121375AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ]
+ ],
+ [
+  "1364",
+  "22809b19-54ca-4d88-8d26-9577637c184e",
+  "en",
+  "Diagnosis",
+  "Diagnosis (MSF)",
+  [
+   "aa295620-4576-4459-93ae-00bac0de4c77"
+  ]
+ ]
+]

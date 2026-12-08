@@ -1,8 +1,13 @@
 <config>
     <globalProperties>
+        <!-- MHPSS safe-house demo: French by default, English allowed -->
+        <globalProperty>
+            <property>default_locale</property>
+            <value>fr</value>
+        </globalProperty>
         <globalProperty>
             <property>locale.allowed.list</property>
-            <value>en, en_GB, es, fr, he, km</value>
+            <value>fr, en</value>
         </globalProperty>
     </globalProperties>
 </config>

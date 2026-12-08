@@ -1,0 +1,3 @@
+Uuid,Role name,Description,Inherited roles,Privileges,_order:1000
+b5e7d3a9-2f4c-4b18-a6e0-7c9d1f3b5e46,Mental Health Clinician,Clinician with access to MHPSS / mhGAP case records,,View Mental Health; Edit Mental Health
+c8f1a4b6-3d2e-4c59-b7a1-8e0d2f4c6a57,Audit Viewer,Can review the record-view audit log,,View Access Log

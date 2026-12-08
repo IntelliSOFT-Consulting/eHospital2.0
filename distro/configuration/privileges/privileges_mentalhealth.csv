@@ -1,0 +1,4 @@
+Uuid,Privilege name,Description,_order:1000
+4c1f2a6e-8d3b-4e7a-9f15-2b6c0d9e7a11,View Mental Health,Able to view Mental Health encounters (safe-house case records)
+7e9b3d42-1c5a-4f86-b0d7-3a8e5f2c6b24,Edit Mental Health,Able to create and edit Mental Health encounters (safe-house case records)
+d2a8c6f1-5e3b-4a97-8c40-9f1b7e2d3a35,View Access Log,Able to view the record-view audit log (who opened which case record)
