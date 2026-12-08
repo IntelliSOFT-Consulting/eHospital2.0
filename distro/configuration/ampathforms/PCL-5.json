@@ -1,0 +1,770 @@
+{
+  "name": "PCL-5",
+  "uuid": "08fd1d1a-bce5-5924-9315-803a3659c427",
+  "version": "1",
+  "published": true,
+  "retired": false,
+  "description": "PTSD Checklist for DSM-5 (PCL-5), US National Center for PTSD. Auto-scored. French wording is a non-validated working translation.",
+  "processor": "EncounterFormProcessor",
+  "encounter": "Mental Health",
+  "encounterType": "95d68645-1b72-4290-be0b-ec1fb64bc067",
+  "referencedForms": [],
+  "pages": [
+    {
+      "label": "PTSD Checklist for DSM-5 (PCL-5)",
+      "sections": [
+        {
+          "label": "In the past month, how much were you bothered by:",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "label": "1. Repeated, disturbing memories of the stressful experience",
+              "type": "obs",
+              "id": "pcl5Item01",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "560229a3-71f9-5fdd-a3ae-72c5bd689241",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "2. Repeated, disturbing dreams of the stressful experience",
+              "type": "obs",
+              "id": "pcl5Item02",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "95814865-b768-5102-a1ef-527c413562bf",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "3. Feeling or acting as if the stressful experience were happening again",
+              "type": "obs",
+              "id": "pcl5Item03",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "14b112f9-25bf-51ed-b0d7-c484d585fbb2",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "4. Feeling very upset when reminded of the stressful experience",
+              "type": "obs",
+              "id": "pcl5Item04",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "f362f7be-5069-58ef-bd46-20cb266a5687",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "5. Strong physical reactions when reminded of the stressful experience",
+              "type": "obs",
+              "id": "pcl5Item05",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "6628fc7d-9677-5eee-afae-6c34b071e852",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "6. Avoiding memories, thoughts or feelings related to the experience",
+              "type": "obs",
+              "id": "pcl5Item06",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "5acc9c54-2b14-5cbf-88b8-cda9368ac9c9",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "7. Avoiding external reminders of the experience",
+              "type": "obs",
+              "id": "pcl5Item07",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "54fd6c05-1a7c-5c40-8929-9c146b980f2d",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "8. Trouble remembering important parts of the experience",
+              "type": "obs",
+              "id": "pcl5Item08",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "9d359673-a922-5164-bc4d-86ccf47920a6",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "9. Strong negative beliefs about yourself, others or the world",
+              "type": "obs",
+              "id": "pcl5Item09",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "199ebb9b-877a-587f-8239-c1b383acdc56",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "10. Blaming yourself or someone else for the experience or what happened after it",
+              "type": "obs",
+              "id": "pcl5Item10",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "d5ae8214-2891-52b3-887f-cd2abb631706",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "11. Strong negative feelings such as fear, horror, anger, guilt or shame",
+              "type": "obs",
+              "id": "pcl5Item11",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "8b9140c7-7d8f-5974-9d67-1e77db3bfd8f",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "12. Loss of interest in activities you used to enjoy",
+              "type": "obs",
+              "id": "pcl5Item12",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "eaf94d58-d8da-577d-9e2b-f8bd8a5423ea",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "13. Feeling distant or cut off from other people",
+              "type": "obs",
+              "id": "pcl5Item13",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "3c897a1f-d77e-5eaf-8e1b-9ef79570833c",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "14. Trouble experiencing positive feelings",
+              "type": "obs",
+              "id": "pcl5Item14",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "a566e1e7-2b13-511c-bede-d0565742f955",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "15. Irritable behaviour, angry outbursts or acting aggressively",
+              "type": "obs",
+              "id": "pcl5Item15",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "260c6e3e-6cb7-5155-8486-0be16efce725",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "16. Taking too many risks or doing things that could cause you harm",
+              "type": "obs",
+              "id": "pcl5Item16",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "cb83b50c-eb78-5375-99d9-9e1d4758a865",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "17. Being 'superalert', watchful or on guard",
+              "type": "obs",
+              "id": "pcl5Item17",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "8ffd0e1f-835d-534c-b011-2349fdc6e531",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "18. Feeling jumpy or easily startled",
+              "type": "obs",
+              "id": "pcl5Item18",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "939222db-5e90-5276-a090-45dd9d796362",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "19. Having difficulty concentrating",
+              "type": "obs",
+              "id": "pcl5Item19",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "3210ac02-0be8-5ffe-a6bb-a9f2cb4f9761",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "20. Trouble falling or staying asleep",
+              "type": "obs",
+              "id": "pcl5Item20",
+              "required": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "80285a0e-79ef-5391-b4db-7789d8ae56f0",
+                "answers": [
+                  {
+                    "concept": "160215AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Not at all (0)"
+                  },
+                  {
+                    "concept": "1d239306-2c91-571f-b536-9d7b05e7e5e0",
+                    "label": "A little bit (1)"
+                  },
+                  {
+                    "concept": "e6e7f181-7fc2-53df-8f9f-a4b9ec652db1",
+                    "label": "Moderately (2)"
+                  },
+                  {
+                    "concept": "35b34d6c-ebc3-5873-a1b0-34a8d0b42378",
+                    "label": "Quite a bit (3)"
+                  },
+                  {
+                    "concept": "bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6",
+                    "label": "Extremely (4)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "Scores",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "label": "PCL-5 total score (0-80)",
+              "type": "obs",
+              "id": "pcl5Total",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "de053c84-325a-5bbe-b197-e4edaf58f289",
+                "calculate": {
+                  "calculateExpression": "(pcl5Item01 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item01 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item01 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item01 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item02 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item02 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item02 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item02 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item03 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item03 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item03 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item03 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item04 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item04 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item04 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item04 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item05 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item05 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item05 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item05 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item06 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item06 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item06 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item06 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item07 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item07 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item07 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item07 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item08 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item08 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item08 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item08 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item09 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item09 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item09 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item09 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item10 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item10 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item10 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item10 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item11 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item11 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item11 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item11 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item12 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item12 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item12 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item12 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item13 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item13 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item13 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item13 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item14 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item14 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item14 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item14 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item15 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item15 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item15 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item15 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item16 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item16 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item16 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item16 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item17 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item17 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item17 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item17 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item18 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item18 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item18 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item18 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item19 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item19 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item19 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item19 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item20 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item20 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item20 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item20 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)"
+                }
+              }
+            },
+            {
+              "label": "Cluster B score (intrusion, items 1-5, 0-20)",
+              "type": "obs",
+              "id": "pcl5ClusterB",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "fcb56b3e-9fc4-5125-a4d4-3384ef4855ce",
+                "calculate": {
+                  "calculateExpression": "(pcl5Item01 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item01 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item01 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item01 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item02 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item02 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item02 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item02 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item03 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item03 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item03 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item03 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item04 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item04 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item04 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item04 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item05 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item05 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item05 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item05 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)"
+                }
+              }
+            },
+            {
+              "label": "Cluster C score (avoidance, items 6-7, 0-8)",
+              "type": "obs",
+              "id": "pcl5ClusterC",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "1e1a4406-4d90-5752-b467-1d9f60d14f8c",
+                "calculate": {
+                  "calculateExpression": "(pcl5Item06 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item06 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item06 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item06 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item07 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item07 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item07 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item07 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)"
+                }
+              }
+            },
+            {
+              "label": "Cluster D score (negative alterations in cognition and mood, items 8-14, 0-28)",
+              "type": "obs",
+              "id": "pcl5ClusterD",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "174e68b9-5f9f-5554-bd7d-7926c0ebce24",
+                "calculate": {
+                  "calculateExpression": "(pcl5Item08 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item08 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item08 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item08 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item09 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item09 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item09 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item09 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item10 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item10 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item10 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item10 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item11 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item11 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item11 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item11 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item12 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item12 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item12 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item12 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item13 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item13 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item13 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item13 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item14 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item14 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item14 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item14 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)"
+                }
+              }
+            },
+            {
+              "label": "Cluster E score (alterations in arousal and reactivity, items 15-20, 0-24)",
+              "type": "obs",
+              "id": "pcl5ClusterE",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "number",
+                "concept": "bc45a7c6-6683-57f0-bb17-0e57f7600481",
+                "calculate": {
+                  "calculateExpression": "(pcl5Item15 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item15 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item15 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item15 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item16 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item16 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item16 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item16 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item17 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item17 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item17 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item17 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item18 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item18 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item18 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item18 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item19 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item19 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item19 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item19 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item20 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item20 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item20 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item20 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)"
+                }
+              }
+            },
+            {
+              "label": "Provisional PTSD (total of 33 or more)",
+              "type": "obs",
+              "id": "pcl5ProvisionalPtsd",
+              "readonly": true,
+              "questionOptions": {
+                "rendering": "radio",
+                "concept": "209fcc18-deca-5c1d-951c-2183f817c31e",
+                "answers": [
+                  {
+                    "concept": "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "Yes"
+                  },
+                  {
+                    "concept": "1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                    "label": "No"
+                  }
+                ],
+                "calculate": {
+                  "calculateExpression": "(!isEmpty(pcl5Item01) && !isEmpty(pcl5Item02) && !isEmpty(pcl5Item03) && !isEmpty(pcl5Item04) && !isEmpty(pcl5Item05) && !isEmpty(pcl5Item06) && !isEmpty(pcl5Item07) && !isEmpty(pcl5Item08) && !isEmpty(pcl5Item09) && !isEmpty(pcl5Item10) && !isEmpty(pcl5Item11) && !isEmpty(pcl5Item12) && !isEmpty(pcl5Item13) && !isEmpty(pcl5Item14) && !isEmpty(pcl5Item15) && !isEmpty(pcl5Item16) && !isEmpty(pcl5Item17) && !isEmpty(pcl5Item18) && !isEmpty(pcl5Item19) && !isEmpty(pcl5Item20)) ? (((pcl5Item01 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item01 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item01 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item01 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item02 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item02 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item02 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item02 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item03 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item03 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item03 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item03 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item04 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item04 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item04 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item04 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item05 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item05 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item05 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item05 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item06 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item06 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item06 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item06 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item07 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item07 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item07 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item07 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item08 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item08 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item08 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item08 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item09 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item09 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item09 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item09 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item10 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item10 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item10 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item10 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item11 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item11 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item11 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item11 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item12 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item12 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item12 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item12 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item13 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item13 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item13 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item13 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item14 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item14 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item14 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item14 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item15 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item15 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item15 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item15 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item16 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item16 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item16 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item16 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item17 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item17 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item17 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item17 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item18 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item18 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item18 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item18 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item19 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item19 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item19 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item19 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0) + (pcl5Item20 === '1d239306-2c91-571f-b536-9d7b05e7e5e0' ? 1 : pcl5Item20 === 'e6e7f181-7fc2-53df-8f9f-a4b9ec652db1' ? 2 : pcl5Item20 === '35b34d6c-ebc3-5873-a1b0-34a8d0b42378' ? 3 : pcl5Item20 === 'bc7a7c9e-eca4-59bc-9f96-a52d37b23cd6' ? 4 : 0)) >= 33 ? '1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA' : '1066AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA') : null"
+                }
+              }
+            },
+            {
+              "label": "Scoring guidance",
+              "type": "markdown",
+              "id": "pcl5Guidance",
+              "questionOptions": {
+                "rendering": "markdown"
+              },
+              "value": [
+                "Scores are calculated automatically once items are answered. A total of 31-33 or more suggests probable PTSD; this form flags a total of 33 or more. The PCL-5 supports, but does not replace, a clinical diagnosis (e.g. CAPS-5). A change of 10 points or more suggests a clinically meaningful change."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
