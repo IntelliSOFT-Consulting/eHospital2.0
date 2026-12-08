@@ -42,6 +42,13 @@ Notes:
   `concepts/pcl5.csv` and the `ampathforms` F29–F35 and PCL-5 forms.
 - Envers: `OMRS_EXTRA_HIBERNATE_INTEGRATION_ENVERS_ENABLED=true` and `..._HBM2DDL_AUTO=update` in the compose file.
 
+## Known build issue (8 Dec 2026)
+The feature CI built the backend image (distro + auditlogweb) successfully. The frontend image failed in
+`openmrs assemble`: `@intellisoftkenya/esm-login-app` and `@intellisoftkenya/esm-patient-flags-app` at `next`
+(6.0.4-pre.445) are missing their entry JS and routes.json. This is not caused by this branch. Fix it first:
+pin both packages in `frontend/spa-assemble-config.json` to the last good published version (`npm view <pkg> versions`),
+or republish them.
+
 ## Test plan after deploy
 1. Log in. The UI should come up in French, and English should be selectable.
 2. Admin > Audit Log Web is present, and the `*_audit` tables exist.
