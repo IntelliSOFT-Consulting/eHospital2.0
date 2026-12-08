@@ -25,6 +25,13 @@ RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_config /openmrs/d
 # Clean up after copying needed artifacts
 RUN mvn $MVN_ARGS_SETTINGS clean
 
+### Audit Log Web module (Envers change history + record-read audit), built from a pinned
+### upstream commit: read auditing (openmrs-module-auditlogweb #52) is not in a release yet.
+FROM --platform=$BUILDPLATFORM maven:3.9-eclipse-temurin-8 AS auditlogweb
+ADD https://github.com/openmrs/openmrs-module-auditlogweb.git#5a5a5d56142640dce1ba0c07631480c8cb7701e4 /build
+WORKDIR /build
+RUN --mount=type=cache,target=/root/.m2 mvn -B -DskipTests clean package
+
 ### Run Stage
 # Replace 'nightly' with the exact version of openmrs-core built for production (if available)
 FROM openmrs/openmrs-core:2.8.x-amazoncorretto-17
@@ -43,5 +50,6 @@ COPY --from=dev /openmrs/distribution/openmrs_core/openmrs.war /openmrs/distribu
 
 COPY --from=dev /openmrs/distribution/openmrs-distro.properties /openmrs/distribution/
 COPY --from=dev /openmrs/distribution/openmrs_modules /openmrs/distribution/openmrs_modules
+COPY --from=auditlogweb /build/omod/target/auditlogweb-*.omod /openmrs/distribution/openmrs_modules/
 COPY --from=dev /openmrs/distribution/openmrs_owas /openmrs/distribution/openmrs_owas
 COPY --from=dev  /openmrs/distribution/openmrs_config /openmrs/distribution/openmrs_config

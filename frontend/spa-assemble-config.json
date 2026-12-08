@@ -51,7 +51,8 @@
     "@intellisoftkenya/esm-login-app": "next",
     "@intellisoftkenya/esm-ai-model-app": "next",
     "@intellisoftkenya/esm-messages-app": "next",
-    "@intellisoftkenya/esm-patient-flags-app": "next"
+    "@intellisoftkenya/esm-patient-flags-app": "next",
+    "@openmrs/esm-audit-log-app": "1.0.1-pre.15"
   },
   "excludedFrontendModules": []
 }

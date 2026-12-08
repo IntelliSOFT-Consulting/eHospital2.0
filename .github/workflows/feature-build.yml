@@ -1,0 +1,55 @@
+name: Feature branch build (no deploy)
+
+# Validates content and builds the backend and frontend images for feature branches and PRs.
+# Images are built but never pushed, and nothing here touches the live server.
+# Deployment stays in deploy.yml, which only runs for main.
+
+on:
+  push:
+    branches:
+      - "feature/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: feature-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate MHPSS forms and concepts
+        run: python3 tools/mhpss/validate.py
+      - name: PCL-5 scoring tests
+        run: node tools/pcl5/test_pcl5.js "$PWD/distro/configuration/ampathforms/PCL-5.json"
+      - name: PCL-5 generator is in sync with committed files
+        run: |
+          python3 tools/pcl5/gen_pcl5.py
+          git diff --exit-code -- distro/configuration
+
+  build:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build backend image (distro + auditlogweb)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Build frontend image
+        uses: docker/build-push-action@v6
+        with:
+          context: ./frontend
+          push: false
