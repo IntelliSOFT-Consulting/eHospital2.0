@@ -23,6 +23,12 @@ two spellings of "fully specified" and ignored preferred names). Resolution:
   Never, Depression…) are not imported; the forms use the CIEL concept instead.
 - 19 remaining concepts are imported with " (MSF)" appended to the clashing name(s).
 
+Two CIEL concepts (160215 "Not at all", 5490 "Psychosocial counselling") are also mapped SAME-AS by concepts kept
+in the MSF subset. The OCL importer merges these by mapping, so whichever zip is imported first keeps its UUID: on a
+fresh database the MSF UUIDs win. Content refers to them as `CIEL:160215` / `CIEL:5490`, which Initializer, the REST
+API and the form engine resolve either way. `validate.py` rejects a UUID reference to any such concept
+(`tools/mhpss/ciel_refs.py`).
+
 Details: `tools/mhpss/README.md`, `renamed_names.json`, `remapped_to_ciel.json`.
 
 ## Record-view audit
@@ -38,6 +44,21 @@ Known gaps:
 - Reads that go through FHIR (`/ws/fhir2/R4/...`) use FHIR DAOs, not the core services, and are not captured.
 - The audit table stores the patient's name. Confirm that is acceptable for the safe house, or ask upstream for
   a setting to store the UUID only.
+
+## Access control gap
+
+The Mental Health encounter type has View/Edit Mental Health privileges, but core OpenMRS only applies them to
+encounter searches. A user without the Mental Health Clinician role can still fetch a Mental Health encounter by
+UUID, list its obs (`/ws/rest/v1/obs?patient=`), and read encounters and observations through FHIR, which the O3
+patient chart uses. Tested on 2026-12-08. This needs an access-control design (for example the Data Filter module
+or encounter-level filtering) before real patient data goes in.
+
+Worse, the privilege is not exclusive: at every startup emrapi adds each "API privilege" to the
+`Privilege Level: Full` and `Privilege Level: High` roles, and every `Application:` role (so Doctor and Nurse)
+inherits `Privilege Level: High`. After the first restart following the Initializer load, a Nurse sees Mental
+Health encounters in the encounter list too (tested 2026-12-11). emrapi skips privileges named `App: ...` or
+`Task: ...`, so renaming them to `Task: View Mental Health` / `Task: Edit Mental Health` keeps them out of the
+privilege levels; on an existing database the old grants to the two privilege-level roles must also be removed.
 
 ## Before clinical use
 

@@ -9,7 +9,8 @@ Rebuilds the MSF concept subset and re-ports the LIME EMR mental-health forms.
 4. Produce `remap.json` (MSF id → CIEL code) for clashing MSF answer concepts that have a SAME-AS
    mapping to the exact CIEL concept they clash with (74 concepts).
 5. `python3 build_subset.py WORK EH_CONFIG OUT.zip` → 415 concepts, 588 mappings, 19 concepts suffixed "(MSF)".
-6. `python3 port_forms.py LIME_INITIALIZER_CONFIG EH_CONFIG WORK` → forms + en/fr translations with CIEL UUIDs.
+6. `python3 port_forms.py LIME_INITIALIZER_CONFIG EH_CONFIG WORK` → forms + en/fr translations with CIEL UUIDs,
+   or `CIEL:<code>` where the CIEL UUID depends on OCL import order (`ciel_refs.py`).
 
 Note: `subset.py`'s clash check only matched the `FULLY_SPECIFIED` spelling. MSF exports also use
 `Fully-Specified` and `Fully Specified`; `build_subset.py` normalises these and also checks

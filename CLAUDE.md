@@ -42,16 +42,21 @@ Notes:
   `concepts/pcl5.csv` and the `ampathforms` F29–F35 and PCL-5 forms.
 - Envers: `OMRS_EXTRA_HIBERNATE_INTEGRATION_ENVERS_ENABLED=true` and `..._HBM2DDL_AUTO=update` in the compose file.
 
-## Known build issue (8 Dec 2026)
-The feature CI built the backend image (distro + auditlogweb) successfully. The frontend image failed in
-`openmrs assemble`: `@intellisoftkenya/esm-login-app` and `@intellisoftkenya/esm-patient-flags-app` at `next`
-(6.0.4-pre.445) are missing their entry JS and routes.json. This is not caused by this branch. Fix it first:
-pin both packages in `frontend/spa-assemble-config.json` to the last good published version (`npm view <pkg> versions`),
-or republish them.
+## Frontend package pins
+All `@intellisoftkenya/*` packages at `next` (6.0.4-pre.445) were published without their entry JS and routes.json,
+which breaks `openmrs assemble`. `frontend/spa-assemble-config.json` pins all twelve to 6.0.4-pre.442, the last
+complete version. `@openmrs/esm-user-onboarding-app@4.0.0` is also published without `dist/` (newer versions need
+framework 10+), so it is left out. Before unpinning, check the tarball has `dist/<pkg>.js` and `dist/routes.json`.
+
+## First boot on a fresh database
+- Boot takes 10-25 min: Audit Log Web's `<aop:aspectj-autoproxy/>` makes the Spring refresh spin at 100% CPU.
+- `ehospitalreports` starts before Initializer and NPEs on the missing "Unique OPD Number" identifier type;
+  OpenMRS then unloads all modules (REST 404s). Workaround: set global property `ehospitalreports.started=false`,
+  boot once so Initializer loads the configuration, then set it back to `true` and restart.
 
 ## Test plan after deploy
 1. Log in. The UI should come up in French, and English should be selectable.
-2. Admin > Audit Log Web is present, and the `*_audit` tables exist.
+2. Admin > Audit Log Web is present, and the Envers `*_AUD` tables and `read_audit_log` exist.
 3. Open a patient, start a visit and fill in PCL-5. Check that the total and the B/C/D/E scores update and the flag appears at 33 or more.
 4. Fill in F35 PHQ-9 and F29 MHPSS baseline in French; the obs save with CIEL Yes/No answers.
 5. Open the patient as another user, then check `/openmrs/ws/rest/v1/readauditlogs` for the read.
