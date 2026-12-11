@@ -82,7 +82,7 @@
                 "answers": [
                   {
                     "label": "Counselling",
-                    "concept": "5490AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    "concept": "CIEL:5490"
                   },
                   {
                     "label": "Psychotherapy",

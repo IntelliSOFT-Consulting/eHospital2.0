@@ -3,9 +3,15 @@
 - every concept UUID referenced by the mental-health forms exists in the OCL zips or concept CSVs
 - no fully specified / preferred name clashes between the MSF subset and other content
 - every form label has a French translation
+- no CIEL-style UUID points at a concept whose UUID depends on OCL import order (use "CIEL:<code>"),
+  and every "CIEL:<code>" reference resolves to CIEL content (see ciel_refs.py)
 """
-import csv, glob, json, re, sys, zipfile, collections
+import csv, glob, json, os, re, sys, zipfile, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ciel_refs import scan as scan_ciel
 CFG = "distro/configuration"
+CIEL_UUID = re.compile(r"\b(\d{1,6})A{20,}\b")
+CIEL_MAP = re.compile(r"\bCIEL:(\d{1,6})\b")
 UUID = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}|\b\d{1,6}A{20,}\b")
 FORMS = sorted(glob.glob(f"{CFG}/ampathforms/F[23]?-*_v2.json")) + [f"{CFG}/ampathforms/PCL-5.json"]
 errors = []
@@ -36,6 +42,14 @@ subset_ids = {c.get("external_id") for c in json.load(mhsub.open("export.json"))
 for k, ids in names.items():
     if len(ids) > 1 and ids & subset_ids:
         errors.append(f"MSF subset name clash {k}: {sorted(ids)}")
+claims, ciel_codes = scan_ciel(CFG)
+for f in FORMS + [f"{CFG}/concepts/pcl5.csv"]:
+    txt = open(f, encoding="utf-8").read()
+    for code in sorted(set(CIEL_UUID.findall(txt)) & set(claims)):
+        errors.append(f"{f}: CIEL {code} is referenced by UUID but its UUID depends on OCL import order "
+                      f"(also claimed by {sorted(claims[code])}); use \"CIEL:{code}\"")
+    for code in sorted(set(CIEL_MAP.findall(txt)) - ciel_codes):
+        errors.append(f"{f}: \"CIEL:{code}\" does not resolve to any CIEL concept or mapping in the OCL zips")
 for f in FORMS:
     d = json.load(open(f, encoding="utf-8"))
     refs = set(UUID.findall(json.dumps(d))) - {d["uuid"], d["encounterType"]}

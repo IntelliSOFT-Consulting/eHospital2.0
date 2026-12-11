@@ -55,8 +55,10 @@ CLUSTER_FR = {"B": "intrusion", "C": "évitement", "D": "altérations négatives
               "E": "altérations de l'éveil et de la réactivité"}
 CLUSTER_EN = {"B": "intrusion", "C": "avoidance", "D": "negative alterations in cognition and mood",
               "E": "alterations in arousal and reactivity"}
-# answers: (uuid, en, fr, score). "Not at all" reuses CIEL 160215 already in eHospital.
-ANSWERS = [(CIEL("160215"), "Not at all", "Pas du tout", 0),
+# answers: (concept reference, en, fr, score). "Not at all" reuses CIEL 160215, referenced by mapping:
+# the MSF subset also maps a concept SAME-AS CIEL 160215, so which UUID it ends up with depends on OCL import
+# order (see tools/mhpss/ciel_refs.py). Initializer, REST and the form engine resolve "CIEL:160215" either way.
+ANSWERS = [("CIEL:160215", "Not at all", "Pas du tout", 0),
            (U("ans:1"), "A little bit", "Un peu", 1),
            (U("ans:2"), "Moderately", "Modérément", 2),
            (U("ans:3"), "Quite a bit", "Beaucoup", 3),
